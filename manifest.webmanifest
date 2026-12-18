@@ -1,0 +1,25 @@
+{
+  "name": "语块实验室 · Lexicon Lab",
+  "short_name": "语块实验室",
+  "description": "个人英语表达、短语语块与翻译复盘滚动背诵软件",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF9F6",
+  "theme_color": "#FAF9F6",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
